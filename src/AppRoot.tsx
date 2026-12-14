@@ -1924,7 +1924,7 @@ export function Splash() {
         <RgCode>{snippet}</RgCode>
         <RgText variant="bodyLarge" style={styles.splashEntryStats}>100 lessons · Live demos · Free</RgText>
         <RgButton onPress={() => __router.navigateByUrl("/home")}>Start learning</RgButton>
-        <RgText variant="bodyLarge" style={styles.splashEntryFoot}>Rangular framework 1.2.1 · No account needed</RgText>
+        <RgText variant="bodyLarge" style={styles.splashEntryFoot}>Rangular framework 2.0.0 · No account needed</RgText>
       </RgSection>
     );
   } finally {
@@ -2148,7 +2148,7 @@ export function Home() {
                   ))}
                 </RgList>
               </RgSection>
-              <RgText variant="bodyLarge">100 lessons · Rangular framework 1.2.1</RgText>
+              <RgText variant="bodyLarge">100 lessons · Rangular framework 2.0.0</RgText>
               <RgButton color="danger" onPress={() => askReset()}>Reset all checks</RgButton>
             </RgSection>
           )}
@@ -7746,7 +7746,7 @@ export function About() {
           <RgText variant="bodyLarge" style={styles.aboutLinkLabel}>Data policy</RgText>
           <RgIcon name="chevron-right" size={20} />
         </RgSection>
-        <RgText variant="bodyLarge" style={styles.aboutFoot}>Rangular Tutorial 1.0.0 · Rangular framework 1.2.1</RgText>
+        <RgText variant="bodyLarge" style={styles.aboutFoot}>Rangular Tutorial 1.0.0 · Rangular framework 2.0.0</RgText>
       </RgSection>
     );
   } finally {
@@ -7846,6 +7846,8 @@ export function Install() {
         <RgText variant="bodyLarge">8. Tap Explore Examples to see the sample apps.</RgText>
         <RgText variant="bodyLarge">9. To stop the app, press Ctrl and C together in the terminal.</RgText>
         <RgText variant="bodyLarge">You can also open the my-first-app folder in an editor such as VS Code or Cursor to read the code. The code that describes the screens lives in the src folder.</RgText>
+        <RgText variant="title" style={styles.installSec}>What your app contains</RgText>
+        <RgText variant="bodyLarge">The create command writes the whole dependency set of the app into its package.json. There is nothing else to install by hand. Dependencies: @rangular-framework/ui and @rangular-framework/runtime, @react-native-async-storage/async-storage 2.2.0, @react-native-masked-view/masked-view 0.3.2, expo ~58.1.3, expo-document-picker ~58.0.5, expo-font ~58.0.12, expo-haptics ~58.0.8, expo-image-picker ~58.0.10, react 19.3.0, react-native 0.88.2, react-native-safe-area-context ~5.11.1, react-native-svg 15.16.0 and rxjs ^7.8.2. Dev dependencies: @babel/core ^7.25.2, @types/react ~19.3.0, babel-preset-expo ~58.0.0 and typescript ~6.0.3.</RgText>
         <RgText variant="title" style={styles.installSec}>If the phone does not load the app</RgText>
         <RgText variant="bodyLarge">Expo Go can show the message "It is taking longer than it should". Work through these checks in order.</RgText>
         <RgText variant="bodyLarge">1. Check the Wi-Fi name on the phone and on the computer. One router often broadcasts two networks, a 2.4 GHz one and a 5 GHz one, with names that differ only at the end, such as home_2.4 and home_5. The phone and the computer must be on the same one, or the phone cannot reach the computer. One broadcast can also keep its own devices apart, the way a guest network does. If both are already on the same broadcast and the app still does not load, move both to the other broadcast and try again.</RgText>
@@ -9024,7 +9026,7 @@ export default function App() {
               <RgRow icon="lock" title="Privacy policy" selected={(shell.place === 'privacy')} onPress={() => goPrivacy()} />
               <RgRow icon="file" title="Data policy" selected={(shell.place === 'data-policy')} onPress={() => goDataPolicy()} />
             </RgList>
-            <RgText variant="bodyLarge" style={styles.drawerVersion}>Rangular framework 1.2.1</RgText>
+            <RgText variant="bodyLarge" style={styles.drawerVersion}>Rangular framework 2.0.0</RgText>
           </RgDrawer>
           <RgDialog title="How to use this tutorial" open={shell.howToOpen} onClose={() => closeHowTo()}>
             <RgText variant="bodyLarge">Start at Lesson 1 and go in order. Tap a lesson, read it, try its demo, then mark it done and move to the next one.</RgText>
