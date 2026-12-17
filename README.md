@@ -19,7 +19,7 @@ This app will be published on the App Store and Google Play. This build carries 
 
 ## Run it on your Mac and phone
 
-You need Node.js 20 or newer and Expo Go on your phone. The Expo Go in
+You need Node.js 22 or newer (Node 26 LTS is the project standard) and Expo Go on your phone. The Expo Go in
 the stores today works with Expo SDK 58, and this app uses SDK 58.
 
 ```sh
@@ -43,7 +43,7 @@ repo cloned to run the tutorial.
   natural title size. Home's app bar has the menu icon at the left;
   it opens a drawer with navigation to Home and About, and a footer
   line naming the framework version the app runs on (Rangular
-  framework 1.2.1). The Splash screen has no app bar, by design.
+  framework 2.0.0). The Splash screen has no app bar, by design.
 - Splash screen: what Rangular is and what this app is, in two short
   cards, with a Start learning button.
 - Home: a search field over all 100 lessons (title, subtitle, and
